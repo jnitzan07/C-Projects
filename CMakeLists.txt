@@ -34,20 +34,21 @@ add_executable(random_number_generation
 add_executable(Homework_1-9-10-26 Homework/Homework_1_9-10-26/main.c)
 add_executable(Homework_2-9-20-26 Homework/Homework_2_9-20-26/main.c)
 add_executable(Homework_3-9-27-26 Homework/Homework_3_9-27-26/main.c)
-add_executable(Homework-4-9-28-26 "Homework/Homework_4-9-28-26/main.c")
-add_executable(Homework-5-10-5-26 "Homework/Homework_5-10-5-26/main.c")
-add_executable(Homework-6-10-13-26 "Homework/Homework_6-10-13-26/main.c"
-        Homework/Homework_6-10-13-26/dice.c
-        Homework/Homework_6-10-13-26/dice.h
-        Homework/Homework_6-10-13-26/sic_bo.c
-        Homework/Homework_6-10-13-26/sic_bo.h
-        Homework/Homework_6-10-13-26/greatest_common_divisor.c
-        Homework/Homework_6-10-13-26/greatest_common_divisor.h
-        Homework/Homework_6-10-13-26/prediction.c
-        Homework/Homework_6-10-13-26/prediction.h)
-add_executable(Homework_7-10-26-26 Homework/Homework_7-10-26-26/main.c)
-add_executable(Homework_8-11-4-26 Homework/Homework_8-11-4-26/main.c)
-add_executable(Homework_9-11-15-26 Homework/Homework_9-11-15-26/main.c)
+add_executable(Homework-4-9-28-26 "Homework/Homework_4_9-28-26/main.c")
+add_executable(Homework-5-10-5-26 "Homework/Homework_5_10-5-26/main.c")
+add_executable(Homework-6-10-13-26 "Homework/Homework_6_10-13-26/main.c"
+        Homework/Homework_6_10-13-26/dice.c
+        Homework/Homework_6_10-13-26/dice.h
+        Homework/Homework_6_10-13-26/sic_bo.c
+        Homework/Homework_6_10-13-26/sic_bo.h
+        Homework/Homework_6_10-13-26/greatest_common_divisor.c
+        Homework/Homework_6_10-13-26/greatest_common_divisor.h
+        Homework/Homework_6_10-13-26/prediction.c
+        Homework/Homework_6_10-13-26/prediction.h)
+add_executable(Homework_7-10-26-26 Homework/Homework_7_10-26-26/main.c)
+add_executable(Homework_8-11-4-26 Homework/Homework_8_11-4-26/main.c)
+add_executable(Homework_9-11-15-26 Homework/Homework_9_11-15-26/main.c)
+add_executable(Homework_10-11-29-26 Homework/Homework_10_11-29-26/main.c)
 
 #Leetcode
 add_executable(Add-2-Numbers "Leetcode/Add Two Numbers/main.c")
